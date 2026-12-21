@@ -50,7 +50,7 @@ ASCII-Gaze/
 2. Navigate to the project folder:
 
    ```bash
-   cd YOUR-REPOSITORY
+   (https://github.com/Yuvresh-Gavale/ASCII-Gaze-by-Yuvresh/tree/main)
    ```
 
 3. Install the required libraries:
