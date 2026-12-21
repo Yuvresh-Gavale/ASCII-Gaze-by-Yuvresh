@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ascii_frames_cache.pkl
+1000105898.mp4
